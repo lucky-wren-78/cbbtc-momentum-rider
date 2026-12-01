@@ -27,8 +27,10 @@ Why these numbers (tuned on the frozen dev window, 1,440 bars):
     TP/SL=100 bps, H=180 bars all land within a few dollars of each other
     on the dev window, and the chosen set stays positive on every 6-hour
     quarter of it (+11.9 / +10.5 / +6.6 / -0.2 USDC) and at double fees.
-  * Dev-window result (local replay of the exact fill model): net PnL
-    +$24.59 on 14 filled orders (7 round trips), max drawdown 1.26%.
+  * Dev-window result (official local grade, kit harness, 1,440 bars):
+    net PnL +$24.587054 on 14 filled orders (7 round trips, 5 won),
+    max drawdown 1.2569%, fees $5.70, exposure 73.3%, 0 rejected orders,
+    two executions reproduce byte for byte.
 
 The dev window trends up, so a rider like this is mostly long; in a
 falling window the same rules keep it in cash except for genuine
